@@ -4,7 +4,7 @@
 
 ## ⬇️ ดาวน์โหลด
 
-**[ดาวน์โหลด 0JAY Moonlight เวอร์ชันล่าสุด](https://github.com/fbpinote-svg/0jay-moonlight-download/releases/latest/download/0JAY-Moonlight-Setup.exe)** (17 MB) · ตอนนี้คือ 2.0.0 (หน้าตาใหม่สีขาวดำ)
+**[ดาวน์โหลด 0JAY Moonlight เวอร์ชันล่าสุด](https://github.com/fbpinote-svg/0jay-moonlight-download/releases/latest/download/0JAY-Moonlight-Setup.exe)** (17 MB) · ตอนนี้คือ 2.0.1 (หน้าตาใหม่สีขาวดำ)
 
 ลิงก์นี้ได้เวอร์ชันล่าสุดเสมอ ใช้ลิงก์เดิมได้ทุกครั้งที่มีอัปเดต
 
